@@ -1,0 +1,249 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Agu+Display&family=Arizonia&family=Bangers&family=Bungee+Inline&family=Cabin+Sketch:wght@400;700&family=Caveat:wght@400..700&family=Eater&family=Faculty+Glyphic&family=Fredericka+the+Great&family=Libre+Barcode+39&family=Marmelad&family=Merienda:wght@300..900&family=Orbitron&family=Pacifico&family=Playwrite+DE+Grund+Guides&family=Rammetto+One&family=Righteous&family=Rubik+Bubbles&family=Rubik+Vinyl&family=Sixtyfour:SCAN@-34&family=Sour+Gummy:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Agu+Display&family=Arizonia&family=Bangers&family=Bungee+Inline&family=Cabin+Sketch:wght@400;700&family=Caveat:wght@400..700&family=Eater&family=Faculty+Glyphic&family=Fredericka+the+Great&family=Libre+Barcode+39&family=Marmelad&family=Merienda:wght@300..900&family=Orbitron&family=Pacifico&family=Playwrite+DE+Grund+Guides&family=Rammetto+One&family=Righteous&family=Rowdies:wght@300;400;700&family=Rubik+Bubbles&family=Rubik+Vinyl&family=Sixtyfour:SCAN@-34&family=Sour+Gummy:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+}
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgb(0, 0, 0);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.hed{
+    background-image:url(https://theorganicgrocerystore.com.au/cdn/shop/files/fresh-produce-4.jpg?v=1614815335);
+    width: 100%;
+    height: 100vh;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    overflow: hidden;
+}
+header {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    background: #e0dfdbb3;
+    height: 50px;
+    padding: 0 20px;
+}
+.nav_bar ul {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    gap: 80px;
+}
+.nav_bar ul li {
+    list-style: none;
+}
+.nav_bar ul li a {
+    text-decoration: none;
+    color: rgb(18, 165, 10);
+}
+.btn{
+    background-color: rgb(18, 165, 10);
+    color: white;
+    padding: 5px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.content{
+    display: flex;
+    flex-direction: column;
+    align-items:center;
+    justify-content: flex-start;
+    height: 100vh;
+    text-align: center;
+    padding-left: 500px;
+
+}
+.cont_button{
+    padding-top: 20px;
+}
+.cont_button .btn{
+    padding: 10px 25px;
+    font-size: 15px;
+    font-weight: bold;
+}
+.content p{
+    font-size: 15px;
+    font-weight: 900;
+}
+.content .heading{
+    padding: 100px 0 20px 0;
+}
+.content .heading p{
+    font-family: "Merienda", cursive;
+    font-size: 60px;
+    font-weight: 900;
+    color: rgb(18, 165, 10);
+}
+aside{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    padding-top: 30px;
+    background-color: #fcfaee 50%, #d8e267 50%;
+}
+.aside_product_list{
+    background: transparent;
+}
+.product_list{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    padding-top: 30px;
+    background-color: transparent;
+}
+.product_list h3{
+    font-family: "Merienda", cursive;
+    font-size: 30px;
+    font-weight: 900;
+    color: rgb(18, 165, 10);
+}
+.item_card{
+    width: 100%;
+    background-color: #fcfaee;
+    border-radius: 10px;
+    margin: 20px;
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    align-items: flex-start;
+    gap: 20px;
+    cursor: pointer;
+}
+.card{
+    width: 150px;
+    height: 200px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    padding: 20px;
+    gap: 5px;
+    box-shadow:10px 0 20px #d8e267 ;
+    border-radius: 5px;
+}
+.card img{
+    width: 145px;
+    height: 145px;
+    border-radius: 5px;
+}
+.food_information{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 100%;
+    padding:20px 0;
+    gap: 20px;
+    /* background-color: #d8e267;
+    box-shadow: 0 0 10px #fcfaee,inset 0 0 20px #fcfaee; */
+}
+.food_information h2{
+    font-family: "Merienda", cursive;
+    font-size: 40px;
+    font-weight: 900;
+    color: rgb(18, 165, 10);
+    padding: 20px;
+}
+.information{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    width: 95%;
+    height: 200px;
+    border-radius: 10px;
+    box-shadow: #bdf806 10px 0 15px 0;
+    gap: 100px;
+}
+.info_cont{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 70%;
+    height: 100%;
+}
+.info_cont h3{
+    font-family: "Merienda", cursive;
+    font-size: 30px;
+    font-weight: 900;
+    color: rgb(18, 165, 10);
+}
+.info_cont p{
+    font-size: 15px;
+    font-weight: 900;
+    text-align: center;
+    padding: 0 20px;
+}
+.info_banner img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 10px;
+}
+footer{
+    background-color: #035a52;
+    width: 100%;
+    height: 250px;
+    color: #fcfaee;
+}
+.footer_info{
+    width: 100%;
+    height: 200px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+    padding: 0 50px;
+}
+.follow_icon ul{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+.icon a{
+    text-decoration: none;
+    color: #d8e267;
+    font-size: 20px;
+}
+.icon a i{
+    font-size: 30px;
+    padding: 20px;
+}
+.services ul{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+.services ul li{
+    list-style: none;
+}
+.services ul li a{
+    text-decoration: none;
+    color: rgba(255, 204, 255, 0.833);
+    font-family: "Rowdies", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+    font-size: 15px;
+    transition: color 0.3s ease;
+}
